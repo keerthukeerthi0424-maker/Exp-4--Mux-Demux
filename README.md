@@ -179,7 +179,10 @@ The design was compiled and simulated using Synopsys VCS, and the functionality 
 
 ## Output
 ### Mux1to2
+<img width="1906" height="1006" alt="Screenshot 2026-12-04 123944" src="https://github.com/user-attachments/assets/de011633-4520-4814-8f5c-03fa05088338" />
 
+### demux2to1
+<img width="1906" height="977" alt="Screenshot 2026-12-04 124050" src="https://github.com/user-attachments/assets/9ff7f214-9e8b-4c29-955e-9fed6b7949b5" />
 
 ## Viva-Voce Questions
 
