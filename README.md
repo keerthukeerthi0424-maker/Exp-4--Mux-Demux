@@ -84,7 +84,10 @@ The 2:1 Multiplexer and 1:2 Demultiplexer were realized using Verilog HDL:
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected truth table.
 
 ## Output
-
+### MUX1 to 2
+<img width="1906" height="1006" alt="Screenshot 2026-12-04 123944" src="https://github.com/user-attachments/assets/903f5b9d-dd9a-4603-83fc-57aa682f56b8" />
+### DEMUX2to 1
+<img width="1906" height="977" alt="Screenshot 2026-12-04 124050" src="https://github.com/user-attachments/assets/9edd606f-5e87-4ab4-9b89-f17595b60bff" />
 
 ## Viva-Voce Questions
 
